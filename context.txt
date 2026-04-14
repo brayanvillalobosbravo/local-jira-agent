@@ -1,0 +1,13 @@
+# Context File for Ticket Estimation
+
+This file contains context information to help estimate time required for tickets.
+Spike or research tickets should be estimated with 2 default points, which is the average time for a spike ticket. If a ticket is expected to take more or less time than the average.
+
+| Points   | Days                 |
+|----------|----------------------|
+| .5       | 1 DAY or LESS        |
+| 1        | 1 DAY - 3 DAYS       |
+| 2        | 4-7 DAYS             |
+| 3        | 8-10 DAYS            |
+| 5        | 11-20 DAYS           |
+| 8        | Greater than 20 DAYS |
